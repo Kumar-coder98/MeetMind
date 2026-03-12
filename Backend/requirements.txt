@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+supabase
+openai-whisper
+groq
+chromadb
+pydub
+python-dotenv
+httpx
+numpy
+torch
+pydantic[email]
+opencv-python-headless
+pytesseract
+Pillow
